@@ -46,7 +46,7 @@ aws s3api create-bucket \
 ```
 
 ![S3 create bucket output showing location](screenshots/aws-s3api-create-bucket-output.png)
-![S3 bucket creation output](screenshots/1fcbc94c-c413-409a-a760-bbb7ce92ecb2.png)
+
 
 ![S3 bucket list showing lab-bucket94](screenshots/aws-s3-bucket-list.png)
 
@@ -73,7 +73,6 @@ aws iam create-login-profile --user-name awsS3user --password Training123!
 ```bash
 aws iam list-policies --query "Policies[?contains(PolicyName,'S3')]"
 ```
-![S3 policies listing](screenshots/aws-iam-list-policies-s3.png)
 ![Alternative S3 policies listing](screenshots/aws-iam-list-policies-s3-alt.png)
 
 ```bash
@@ -81,12 +80,11 @@ aws iam attach-user-policy \
   --policy-arn arn:aws:iam::aws:policy/AmazonS3FullAccess \
   --user-name awsS3user
 ```
-![Attach AmazonS3FullAccess policy to user](screenshots/aws-iam-attach-user-policy-fullaccess.png)
 
 ```bash
 aws iam list-attached-user-policies --user-name awsS3user
 ```
-![User with AmazonS3FullAccess attached](screenshots/53daf81d-1f90-413c-a47e-bc4f1b66591f.png)
+![IAM user attached policies](screenshots/aws-iam-list-attached-user-policies.png)
 
 The new user is used to log in and verify access:
 ![IAM user login form](screenshots/aws-iam-user-login-form.png)

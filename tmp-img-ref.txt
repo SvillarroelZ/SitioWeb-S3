@@ -1,0 +1,1 @@
+![IAM user attached policies](screenshots/aws-iam-list-attached-user-policies.png)
